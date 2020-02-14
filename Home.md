@@ -1,3 +1,6 @@
+### 参考URL
+https://blog.cloud-acct.com/posts/spa-rails-new-project
+
 ### 最新版のrubyをinstallする
 `rbenv install --list`
 `rbenv install 2.6.3`
